@@ -8,11 +8,10 @@ The model is available on HuggingFace, in the [Yiddish-NLP](https://huggingface.
 
 - **[Yiddish-NLP/MameLoshnLM](https://huggingface.co/Yiddish-NLP/MameLoshnLM)**, the model weights and model card with full evaluation results
 
-The model is released for non-commercial use under CC BY-NC 4.0 (and, as a Llama 3.1 derivative, the Llama 3.1 Community License).
-
+The model is released for non-commercial use under CC BY-NC 4.0.
 ## Coming soon
 
-We will soon upload more materials to this repository and to the HuggingFace organization, including **Kashes**, the first Yiddish evaluation benchmark, spanning part-of-speech tagging, dependency parsing, lemmatization, transliteration, paraphrase detection, commonsense reasoning, question answering, named entity recognition, and machine translation.
+We will soon upload more materials to this repository and to the HuggingFace organization, including **Kashes**, the first Yiddish evaluation benchmark.
 
 ## Citation
 
