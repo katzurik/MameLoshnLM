@@ -1,6 +1,6 @@
 # MameLoshnLM
 
-MameLoshnLM is an 8B-parameter language model for Yiddish, built by continued pretraining of Llama 3.1 8B on the Yiddish Book Center's Digital Yiddish Library. To our knowledge, it is the first large generative language model adapted specifically to Yiddish. The accompanying paper has been accepted to COLM 2026.
+MameLoshnLM is an 8B-parameter language model for Yiddish, built by continued pretraining of Llama 3.1 8B on a curated native-Yiddish corpus combining contemporary web-native sources with an extensive collection of literary materials. To our knowledge, it is the first large generative language model adapted specifically to Yiddish. The accompanying paper has been accepted to COLM 2026.
 
 ## Model
 
