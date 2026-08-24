@@ -14,9 +14,18 @@ The model is released for non-commercial use under CC BY-NC 4.0.
 We will soon upload more materials to this repository and to the HuggingFace organization, including **Kashes**, the first Yiddish evaluation benchmark.
 
 ## Citation
+Please cite our work using:
 
-The citation and BibTeX will be added once the COLM 2026 camera-ready version is published.
-
+```bibtex
+@inproceedings{
+katz2026mameloshnlm,
+title={MameLoshn{LM}: Yiddish Language Model and Evaluation Benchmark},
+author={Uri Katz and Omer Goldman and Tomasz Limisiewicz and Reut Tsarfaty and Noah A. Smith},
+booktitle={Third Conference on Language Modeling},
+year={2026},
+url={https://openreview.net/forum?id=4XiuQQu58H}
+}
+```
 ## Acknowledgments
 
 We are deeply grateful to the [Yiddish Book Center](https://www.yiddishbookcenter.org/), which granted us permission to train on the Yiddish Book Center's Digital Yiddish Library. This model and the accompanying research would not have been possible without their support and their decades of work digitizing and preserving Yiddish literature.
